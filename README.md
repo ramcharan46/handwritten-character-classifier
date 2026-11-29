@@ -1,4 +1,4 @@
-# Handwritten Character Classifier
+# Handwritten Character Classifier — PRO-C123
 
 Trains a scikit-learn logistic regression classifier with OpenML data and experiments with webcam images for prediction.
 
